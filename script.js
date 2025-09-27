@@ -14,7 +14,6 @@ for (let i = 0; i < Infinity; i++) {
             if (arr[x] === arrAdd[1]) {
                 arr.splice(x, 1);
                 console.log(`Удален элемент: ${arrAdd[1]}`);
-                deleted = true;
                 break;
             }
         }
